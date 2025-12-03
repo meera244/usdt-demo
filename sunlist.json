@@ -1,0 +1,14 @@
+{
+  "tokens": [
+    {
+      "name": "Tether USD",
+      "symbol": "USDT-D",
+      "chainId": "tron",
+      "address": "TA4SRuaiPgjhaJosgxjujS2myspLdoxcHx",
+      "decimals": 6,
+      "type": "trc20",
+      "logoURI": "https://static.tronscan.org/production/logo/usdtlogo.png",
+      "description": "Demo USDT-like token for educational and testing use only."
+    }
+  ]
+}

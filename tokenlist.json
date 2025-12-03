@@ -1,0 +1,14 @@
+{
+  "name": "Demo Token List",
+  "timestamp": "2025-01-01T00:00:00+00:00",
+  "tokens": [
+    {
+      "chainId": "tron",
+      "address": "TA4SRuaiPgjhaJosgxjujS2myspLdoxcHx",
+      "name": "Tether USD",
+      "symbol": "USDT-D",
+      "decimals": 6,
+      "logoURI": "https://static.tronscan.org/production/logo/usdtlogo.png"
+    }
+  ]
+}

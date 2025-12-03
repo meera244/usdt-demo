@@ -1,0 +1,13 @@
+ {
+  "name": "Tether USD",
+  "symbol": "USDT-D",
+  "decimals": 6,
+  "type": "trc20",
+  "network": "Nile Testnet",
+  "contract_address": "TA4SRuaiPgjhaJosgxjujS2myspLdoxcHx",
+  "description": "Educational Demo USDT token on Tron Nile Testnet. Not real USDT.",
+  "logoURI": "https://static.tronscan.org/production/logo/usdtlogo.png",
+  "links": {
+    "explorer": "https://tronscan.org/#/contract/TA4SRuaiPgjhaJosgxjujS2myspLdoxcHx/code"
+  }
+}
